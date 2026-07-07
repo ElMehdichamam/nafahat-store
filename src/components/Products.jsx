@@ -1,11 +1,8 @@
 import { useRef, useMemo, useState } from "react"
 import { useGSAP } from "@gsap/react"
 import gsap from "gsap"
-import { ScrollTrigger } from "gsap/ScrollTrigger"
 import products from "../data/products"
 import ProductDetail from "./ProductDetail"
-
-gsap.registerPlugin(ScrollTrigger)
 
 const WA_NUMBER = "212XXXXXXXXX"
 
@@ -36,11 +33,6 @@ export default function Products() {
       opacity: 1,
       duration: 0.5,
       ease: "power2.out",
-      scrollTrigger: {
-        trigger: sectionRef.current,
-        start: "top 80%",
-        once: true,
-      },
     })
     gsap.to(cards, {
       y: 0,
@@ -48,11 +40,6 @@ export default function Products() {
       duration: 0.5,
       stagger: 0.1,
       ease: "power2.out",
-      scrollTrigger: {
-        trigger: sectionRef.current,
-        start: "top 75%",
-        once: true,
-      },
     })
   }, [activeCategory])
 

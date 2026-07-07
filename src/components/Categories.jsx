@@ -1,10 +1,7 @@
 import { useRef } from "react"
 import { useGSAP } from "@gsap/react"
 import gsap from "gsap"
-import { ScrollTrigger } from "gsap/ScrollTrigger"
 import { categories } from "../data/products"
-
-gsap.registerPlugin(ScrollTrigger)
 
 export default function Categories() {
   const sectionRef = useRef(null)
@@ -18,11 +15,6 @@ export default function Categories() {
       duration: 0.6,
       stagger: 0.15,
       ease: "power2.out",
-      scrollTrigger: {
-        trigger: sectionRef.current,
-        start: "top 80%",
-        once: true,
-      },
     })
   }, [])
 
