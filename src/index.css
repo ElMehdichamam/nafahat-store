@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@theme {
+  --font-tajawal: "Tajawal", "Cairo", sans-serif;
+  --font-cairo: "Cairo", "Tajawal", sans-serif;
+  --color-cream: #F8F4EC;
+  --color-cream-dark: #EDE6D8;
+  --color-deep-green: #2F4F3E;
+  --color-deep-green-light: #3D6652;
+  --color-deep-green-dark: #1E342A;
+  --color-maroon: #800020;
+  --color-maroon-light: #A3283E;
+  --color-warm-brown: #5C4033;
+  --color-gold-soft: #C4A35A;
+}
+
+body {
+  margin: 0;
+  direction: rtl;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+::selection {
+  background-color: #2F4F3E;
+  color: #F8F4EC;
+}
